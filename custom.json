@@ -29,12 +29,444 @@
    "price": 50
   },
   {
-   "name": "Anti-scuff sheet",
-   "price": 100
-  },
-  {
    "name": "Oiling and knocking",
    "price": 1000
+  }
+ ],
+ "groups": [
+  {
+   "name": "Batter hand",
+   "choices": [
+    {
+     "name": "Right-hand batter",
+     "add": 0
+    },
+    {
+     "name": "Left-hand batter",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Willow type",
+   "choices": [
+    {
+     "name": "English willow",
+     "add": 0
+    },
+    {
+     "name": "Kashmir willow",
+     "add": -6000
+    }
+   ]
+  },
+  {
+   "name": "Grain count (lines on face)",
+   "choices": [
+    {
+     "name": "Maker's choice",
+     "add": 0
+    },
+    {
+     "name": "6+ grains",
+     "add": 0
+    },
+    {
+     "name": "8+ grains",
+     "add": 1500
+    },
+    {
+     "name": "10+ grains",
+     "add": 3000
+    }
+   ]
+  },
+  {
+   "name": "Blade length",
+   "choices": [
+    {
+     "name": "Standard blade",
+     "add": 0
+    },
+    {
+     "name": "Short blade",
+     "add": 0
+    },
+    {
+     "name": "Long blade",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Handle length",
+   "choices": [
+    {
+     "name": "Short handle (SH)",
+     "add": 0
+    },
+    {
+     "name": "Long handle (LH)",
+     "add": 0
+    },
+    {
+     "name": "Super short handle",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Handle thickness",
+   "choices": [
+    {
+     "name": "Standard",
+     "add": 0
+    },
+    {
+     "name": "Thin",
+     "add": 0
+    },
+    {
+     "name": "Thick",
+     "add": 0
+    },
+    {
+     "name": "Ultra thick",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Handle cane",
+   "choices": [
+    {
+     "name": "9-piece Singapore cane",
+     "add": 0
+    },
+    {
+     "name": "3-piece Sarawak cane",
+     "add": 0
+    },
+    {
+     "name": "6-piece cane with rubber and cork inserts",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Face shape",
+   "choices": [
+    {
+     "name": "Semi-rounded",
+     "add": 0
+    },
+    {
+     "name": "Flat",
+     "add": 0
+    },
+    {
+     "name": "Fully rounded (power curve)",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Bow of blade",
+   "choices": [
+    {
+     "name": "Slight bow (about 10 mm)",
+     "add": 0
+    },
+    {
+     "name": "Straight (no bow)",
+     "add": 0
+    },
+    {
+     "name": "Enhanced bow (about 14 mm)",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Spine height",
+   "choices": [
+    {
+     "name": "Mid spine",
+     "add": 0
+    },
+    {
+     "name": "Low spine",
+     "add": 0
+    },
+    {
+     "name": "High spine",
+     "add": 0
+    },
+    {
+     "name": "Extended spine",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Spine width",
+   "choices": [
+    {
+     "name": "Maker's choice",
+     "add": 0
+    },
+    {
+     "name": "55 mm",
+     "add": 0
+    },
+    {
+     "name": "60 mm",
+     "add": 0
+    },
+    {
+     "name": "65 mm",
+     "add": 0
+    },
+    {
+     "name": "70 mm",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Edge thickness exact",
+   "choices": [
+    {
+     "name": "Maker's choice",
+     "add": 0
+    },
+    {
+     "name": "36 mm",
+     "add": 0
+    },
+    {
+     "name": "38 mm",
+     "add": 0
+    },
+    {
+     "name": "40 mm",
+     "add": 0
+    },
+    {
+     "name": "42 mm",
+     "add": 0
+    },
+    {
+     "name": "44 mm",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Concaving (wood removed from back)",
+   "choices": [
+    {
+     "name": "Minimal concave",
+     "add": 0
+    },
+    {
+     "name": "No concave (full back)",
+     "add": 0
+    },
+    {
+     "name": "Semi concave",
+     "add": 0
+    },
+    {
+     "name": "Full concave",
+     "add": 0
+    },
+    {
+     "name": "Scalloped",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Balance and pick-up",
+   "choices": [
+    {
+     "name": "Balanced",
+     "add": 0
+    },
+    {
+     "name": "Light and quick",
+     "add": 0
+    },
+    {
+     "name": "Toe-heavy for power",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Playing style",
+   "choices": [
+    {
+     "name": "All-round",
+     "add": 0
+    },
+    {
+     "name": "Front foot",
+     "add": 0
+    },
+    {
+     "name": "Back foot",
+     "add": 0
+    },
+    {
+     "name": "Power hitting (T20)",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Blade finish",
+   "choices": [
+    {
+     "name": "Natural (unbleached)",
+     "add": 0
+    },
+    {
+     "name": "Light bleached (clean look)",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Toe protection",
+   "choices": [
+    {
+     "name": "No toe guard",
+     "add": 0
+    },
+    {
+     "name": "Toe guard",
+     "add": 50
+    },
+    {
+     "name": "Hard toe guard and binding",
+     "add": 300
+    }
+   ]
+  },
+  {
+   "name": "Face protection",
+   "choices": [
+    {
+     "name": "No face sheet",
+     "add": 0
+    },
+    {
+     "name": "Anti-scuff face sheet",
+     "add": 100
+    },
+    {
+     "name": "Edge tape only",
+     "add": 80
+    },
+    {
+     "name": "Full face sheet and edge tape",
+     "add": 250
+    }
+   ]
+  },
+  {
+   "name": "Grip type",
+   "choices": [
+    {
+     "name": "Standard rubber",
+     "add": 0
+    },
+    {
+     "name": "Octopus",
+     "add": 0
+    },
+    {
+     "name": "Chevron",
+     "add": 0
+    },
+    {
+     "name": "Hexagon traction",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Grip colour",
+   "choices": [
+    {
+     "name": "Black",
+     "add": 0
+    },
+    {
+     "name": "White",
+     "add": 0
+    },
+    {
+     "name": "Blue",
+     "add": 0
+    },
+    {
+     "name": "Red",
+     "add": 0
+    },
+    {
+     "name": "Green",
+     "add": 0
+    },
+    {
+     "name": "Yellow",
+     "add": 0
+    },
+    {
+     "name": "Orange",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Sticker style",
+   "choices": [
+    {
+     "name": "Classic SA Sports",
+     "add": 0
+    },
+    {
+     "name": "Retro",
+     "add": 0
+    },
+    {
+     "name": "Plain, no stickers",
+     "add": 0
+    },
+    {
+     "name": "My own logo (send on WhatsApp)",
+     "add": 0
+    }
+   ]
+  },
+  {
+   "name": "Bat cover",
+   "choices": [
+    {
+     "name": "No cover",
+     "add": 0
+    },
+    {
+     "name": "Standard cover",
+     "add": 300
+    },
+    {
+     "name": "Luxury cover",
+     "add": 600
+    }
+   ]
   }
  ]
 }
