@@ -1,6 +1,37 @@
 {
   "products": [
     {
+      "name": "SA TEST BATTING GLOVES",
+      "category": "gloves",
+      "sub": "Batting",
+      "price": 2500,
+      "image": "/img/sa-test-batting-gloves-mxhy1dhg4b8.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Cow leather",
+        "Full protection",
+        "Light weight"
+      ],
+      "options": [
+        {
+          "name": "Hand",
+          "values": [
+            "Right Hand",
+            "Left Hand"
+          ]
+        }
+      ],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-test-batting-gloves-mxhy1guu1y6.webp",
+        "/img/sa-test-batting-gloves-mxhy1iwlz2j.webp"
+      ],
+      "old_price": 3500
+    },
+    {
       "name": "SA T20 BATTING GLOVES",
       "category": "gloves",
       "sub": "Batting",
