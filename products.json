@@ -1,6 +1,37 @@
 {
   "products": [
     {
+      "name": "SA T20 BATTING GLOVES",
+      "category": "gloves",
+      "sub": "Batting",
+      "price": 2000,
+      "image": "/img/sa-t20-batting-gloves-mxhxwucklg8.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Cow leather",
+        "Half protection",
+        "Light weight"
+      ],
+      "options": [
+        {
+          "name": "Hand",
+          "values": [
+            "Right Hand",
+            "Left Hand"
+          ]
+        }
+      ],
+      "bestseller": false,
+      "new_launch": true,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-t20-batting-gloves-mxhxwwxmws8.webp",
+        "/img/sa-t20-batting-gloves-mxhxwz44vzy.webp"
+      ],
+      "old_price": 3000
+    },
+    {
       "name": "SA PLAYER DUFFEL KIT BAG",
       "category": "kits",
       "sub": "Kit Bags",
