@@ -5,6 +5,44 @@
       "category": "gloves",
       "sub": "Batting",
       "price": 6000,
+      "image": "/img/sa-360-batting-gloves-mxhy6r2eaj2.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Sheep leather",
+        "Full protection",
+        "Light weight"
+      ],
+      "options": [
+        {
+          "name": "Hand",
+          "values": [
+            "Right Hand",
+            "Left Hand"
+          ]
+        },
+        {
+          "name": "Colour",
+          "values": [
+            "Black",
+            "White"
+          ]
+        }
+      ],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-360-batting-gloves-mxhy6tpzpzg.webp",
+        "/img/sa-360-batting-gloves-mxhy6vuq651.webp"
+      ],
+      "old_price": 8000
+    },
+    {
+      "name": "SA 360 BATTING GLOVES",
+      "category": "gloves",
+      "sub": "Batting",
+      "price": 6000,
       "image": "/img/sa-360-batting-gloves-mxhy4cnqimz.webp",
       "description": "",
       "size": "Full Size/Adult Size",
