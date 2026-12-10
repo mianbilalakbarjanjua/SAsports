@@ -1,6 +1,45 @@
 {
   "products": [
     {
+      "name": "SA T20 THIGH PAD",
+      "category": "pads",
+      "sub": "Classic",
+      "price": 1500,
+      "image": "/img/sa-t20-thigh-pad-mxhyf4gegvi.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "SA T20 thai pad",
+        "Dubble thai",
+        "Righ & left size",
+        "Fiber protection"
+      ],
+      "options": [
+        {
+          "name": "Hand",
+          "values": [
+            "Right Hand",
+            "Left Hand"
+          ]
+        },
+        {
+          "name": "Colour",
+          "values": [
+            "Black",
+            "White"
+          ]
+        }
+      ],
+      "bestseller": false,
+      "new_launch": true,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-t20-thigh-pad-mxhyfbqg8jp.webp",
+        "/img/sa-t20-thigh-pad-mxhyfdseutw.webp"
+      ],
+      "old_price": 2190
+    },
+    {
       "name": "SA T20 THAI PAD",
       "category": "pads",
       "sub": "Classic",
