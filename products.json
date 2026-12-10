@@ -55,33 +55,6 @@
       "old_price": 8000
     },
     {
-      "name": "SA THUNDER KIT BAG",
-      "category": "kits",
-      "sub": "Kit Bags",
-      "price": 6500,
-      "image": "/img/sa-thunder-kit-bag-mxhyvk4t045.webp",
-      "description": "Space dubble kit",
-      "size": "Full Size/Adult Size",
-      "features": [
-        "Wheel+ duffel",
-        "Shoes separate pockets",
-        "Helmet separate pockets",
-        "Mobile separate pockets",
-        "Bata separate pockets",
-        "Shoes separate pocket"
-      ],
-      "options": [],
-      "bestseller": false,
-      "new_launch": true,
-      "hidden": false,
-      "gallery": [
-        "/img/sa-thunder-kit-bag-mxhyw0wd5f8.webp",
-        "/img/sa-thunder-kit-bag-mxhyw6im875.webp",
-        "/img/sa-thunder-kit-bag-mxhywfghntd.webp"
-      ],
-      "old_price": 8000
-    },
-    {
       "name": "SA PLAYER EDITION KIT BAG",
       "category": "kits",
       "sub": "Kit Bags",
