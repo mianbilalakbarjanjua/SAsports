@@ -1,6 +1,33 @@
 {
   "products": [
     {
+      "name": "SA PLAYER EDITION KIT BAG",
+      "category": "kits",
+      "sub": "Kit Bags",
+      "price": 9000,
+      "image": "/img/sa-player-edition-kit-bag-mxhyrgmybe5.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "WHEEL+TROLLY+ DUFFEL",
+        "BATS POCKET SEPARATE",
+        "HELMET POCKET SEPARATE",
+        "SHOES POCKET SEPARATE",
+        "GEAR POCKET SEPARATE",
+        "Space dubble kit"
+      ],
+      "options": [],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-player-edition-kit-bag-mxhyrjr32h9.webp",
+        "/img/sa-player-edition-kit-bag-mxhyrok709d.webp",
+        "/img/sa-player-edition-kit-bag-mxhyrr9a59h.webp"
+      ],
+      "old_price": 11000
+    },
+    {
       "name": "SA CHAMPIONS X TEAM BAG",
       "category": "kits",
       "sub": "Kit Bags",
