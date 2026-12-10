@@ -1,6 +1,29 @@
 {
   "products": [
     {
+      "name": "SA CHAMPIONS X TEAM BAG",
+      "category": "kits",
+      "sub": "Kit Bags",
+      "price": 15000,
+      "image": "/img/sa-champions-x-team-bag-mxhyn5k4cit.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Jambo size",
+        "Capacity 3 to 4 kits",
+        "Trolly + 3 wheel"
+      ],
+      "options": [],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-champions-x-team-bag-mxhynadux0m.webp",
+        "/img/sa-champions-x-team-bag-mxhynew1uu6.webp"
+      ],
+      "old_price": 18000
+    },
+    {
       "name": "SA PRO EDITION  SHOULDER BAG",
       "category": "kits",
       "sub": "Kit Bags",
