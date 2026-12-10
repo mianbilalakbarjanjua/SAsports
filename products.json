@@ -5,6 +5,36 @@
       "category": "kits",
       "sub": "Kit Bags",
       "price": 4000,
+      "image": "/img/sa-duffel-kit-bag-mxhz1dpa7s9.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Space dubble kit",
+        "Shoes separate pocket"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            "BLUE",
+            "RED"
+          ]
+        }
+      ],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-duffel-kit-bag-mxhz1fp8gv9.webp",
+        "/img/sa-duffel-kit-bag-mxhz1hdtecp.webp"
+      ],
+      "old_price": 5500
+    },
+    {
+      "name": "SA DUFFEL KIT BAG",
+      "category": "kits",
+      "sub": "Kit Bags",
+      "price": 4000,
       "image": "/img/sa-duffel-kit-bag-mxhyyssrppx.webp",
       "description": "",
       "size": "Full Size/Adult Size",
