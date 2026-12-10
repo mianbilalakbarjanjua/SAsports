@@ -59,7 +59,7 @@ collections:
             fields:
               - { label: "Title / نام", name: title, widget: string }
               - { label: "Picture / تصویر", name: image, widget: image }
-              - { label: "Link (for example pads/) / لنک", name: link, widget: string }
+              - { label: "Link (for example pads/) / لنک", name: link, widget: string, required: false, hint: "Leave EMPTY for a new category: the tile opens its own product page automatically (products with the same category name). / نئی کیٹیگری کے لیے خالی چھوڑیں، ٹائل خود کھل جائے گی۔" }
           - { label: "Players section title / کھلاڑیوں والے حصے کا عنوان", name: trusted_title, widget: string, required: false }
           - label: "Players / customers pictures / کھلاڑیوں کی تصاویر"
             name: trusted
@@ -101,6 +101,8 @@ collections:
               - label: "Category / کیٹیگری"
                 name: category
                 widget: select
+                required: false
+                hint: "For a NEW category (made from a collection tile) leave this and write the name in the box below. / نئی کیٹیگری کے لیے اسے چھوڑ دیں اور نیچے والے خانے میں نام لکھیں۔"
                 options:
                   - { label: "Bats / بلے", value: bats }
                   - { label: "Pads / پیڈز", value: pads }
@@ -111,12 +113,13 @@ collections:
               - label: "Sub-category / ذیلی کیٹیگری"
                 name: sub
                 widget: select
+                required: false
                 hint: "Choose the one that matches the category. Bats: Premium or Classic. Pads: Classic, Colour or Limited. Gloves: Wicketkeeping or Batting. Balls: Match or Practice. Helmets & Guards: Helmets or Guards. Bags & Kits: Kit Bags, Full Kits or Accessories."
                 options: [Premium, Classic, Colour, Limited, Wicketkeeping, Batting, Match, Practice, Helmets, Guards, Kit Bags, Full Kits, Accessories]
+              - { label: "NEW category name / نئی کیٹیگری کا نام", name: new_category, widget: string, required: false, hint: "Only for a new category: write EXACTLY the same name as the collection tile title on the homepage (for example Thigh Pads). Leave empty for Bats, Pads, Gloves etc. / صرف نئی کیٹیگری کے لیے: ہوم پیج کی ٹائل کا نام بالکل وہی لکھیں۔ عام کیٹیگری کے لیے خالی چھوڑیں۔" }
               - { label: "Price in Rs / قیمت (روپے)", name: price, widget: number, value_type: int, min: 0 }
               - { label: "Stock / سٹاک کی تعداد", name: stock, widget: number, value_type: int, min: 0, required: false, hint: "How many pieces are left. 0 = shows Sold out. Leave empty = do not show stock. 10 or fewer = shows Only X left. / خالی چھوڑیں تو سٹاک نہیں دکھے گا۔ ۰ لکھیں تو Sold out۔" }
               - { label: "Photo / تصویر", name: image, widget: image, hint: "One clear photo, ideally with a plain background. It is shrunk automatically. / ایک صاف تصویر، سادہ پس منظر بہتر ہے۔" }
-              - { label: "More photos / مزید تصاویر", name: gallery, widget: list, required: false, hint: "Extra photos shown on the product page. / پروڈکٹ پیج پر اضافی تصاویر", field: { label: "Photo", name: image, widget: image } }
               - { label: "Description / تفصیل", name: description, widget: text, hint: "One or two short lines. / ایک دو مختصر لائنیں۔" }
               - { label: "Size / سائز (e.g. Full Size, 26 inch)", name: size, widget: string, required: false }
               - { label: "Key features, one per line / خاص باتیں", name: features, widget: list, required: false, field: { label: "Feature / خوبی", name: f, widget: string }, hint: "e.g. Sheep leather, Full protection, International standards. / ہر خوبی الگ لائن میں" }
