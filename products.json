@@ -1,6 +1,28 @@
 {
   "products": [
     {
+      "name": "SA DUFFEL KIT BAG",
+      "category": "kits",
+      "sub": "Kit Bags",
+      "price": 4000,
+      "image": "/img/sa-duffel-kit-bag-mxhyyssrppx.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Space dubble kit",
+        "Shoes separate pocket"
+      ],
+      "options": [],
+      "bestseller": false,
+      "new_launch": true,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-duffel-kit-bag-mxhyyuxu12t.webp",
+        "/img/sa-duffel-kit-bag-mxhyywog0ds.webp"
+      ],
+      "old_price": 5500
+    },
+    {
       "name": "SA THUNDER KIT BAG",
       "category": "kits",
       "sub": "Kit Bags",
