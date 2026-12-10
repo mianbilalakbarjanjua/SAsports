@@ -1,6 +1,28 @@
 {
   "products": [
     {
+      "name": "SA PRO EDITION  SHOULDER BAG",
+      "category": "kits",
+      "sub": "Kit Bags",
+      "price": 3200,
+      "image": "/img/sa-pro-edition-shoulder-bag-mxhyjjjgknt.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "SHOES POCKET SEPRATE"
+      ],
+      "options": [],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-pro-edition-shoulder-bag-mxhyjn2u0xx.webp",
+        "/img/sa-pro-edition-shoulder-bag-mxhyjpb26yd.webp",
+        "/img/sa-pro-edition-shoulder-bag-mxhyjrt9nc1.webp"
+      ],
+      "old_price": 4500
+    },
+    {
       "name": "SA PLAYER EDITION KEEPING PAD",
       "category": "pads",
       "sub": "Classic",
