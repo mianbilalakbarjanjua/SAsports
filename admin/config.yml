@@ -170,6 +170,19 @@ collections:
             fields:
               - { label: "Grade name / گریڈ", name: name, widget: string }
               - { label: "Price added to base (Rs) / اضافہ", name: add, widget: number, value_type: int }
+          - label: "More bat options / بلے کے مزید آپشنز (first choice is the default)"
+            name: groups
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Option title / عنوان", name: name, widget: string }
+              - label: "Choices / انتخابات"
+                name: choices
+                widget: list
+                summary: "{{fields.name}}  {{fields.add}}"
+                fields:
+                  - { label: "Choice / انتخاب", name: name, widget: string }
+                  - { label: "Price added in Rs, 0 if none (minus allowed) / اضافی قیمت", name: add, widget: number, value_type: int, default: 0 }
           - label: "Optional extras / اضافی چیزیں"
             name: extras
             widget: list
