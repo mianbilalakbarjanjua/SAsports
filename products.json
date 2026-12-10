@@ -1,6 +1,27 @@
 {
   "products": [
     {
+      "name": "SA PLAYER EDITION KEEPING PAD",
+      "category": "pads",
+      "sub": "Classic",
+      "price": 3500,
+      "image": "/img/sa-player-edition-keeping-pad-mxhyhidm1xe.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "FULL PROTECTION",
+        "LIGHT WEIGHT"
+      ],
+      "options": [],
+      "bestseller": true,
+      "new_launch": false,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-player-edition-keeping-pad-mxhyhkyjqd1.webp"
+      ],
+      "old_price": 5000
+    },
+    {
       "name": "SA T20 THIGH PAD",
       "category": "pads",
       "sub": "Classic",
