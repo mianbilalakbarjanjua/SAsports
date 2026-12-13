@@ -175,7 +175,8 @@
       "gallery": [
         "/img/sa-player-edition-keeping-pad-mxhyhkyjqd1.webp"
       ],
-      "old_price": 5000
+      "old_price": 5000,
+      "mobile_image": "/img/sa-player-edition-keeping-pad-mjj4q.webp"
     },
     {
       "name": "SA T20 THIGH PAD",
@@ -214,7 +215,8 @@
         "/img/sa-t20-thigh-pad-mxhyfbqg8jp.webp",
         "/img/sa-t20-thigh-pad-mxhyfdseutw.webp"
       ],
-      "old_price": 2190
+      "old_price": 2190,
+      "mobile_image": "/img/sa-t20-thigh-pad-m9pvq.webp"
     },
     {
       "name": "SA T20 THAI PAD",
@@ -245,7 +247,8 @@
         "/img/sa-t20-thai-pad-mxhy9ppp541.webp",
         "/img/sa-t20-thai-pad-mxhy9rlnjzo.webp"
       ],
-      "old_price": 2200
+      "old_price": 2200,
+      "mobile_image": "/img/sa-t20-thai-pad-mp6um.webp"
     },
     {
       "name": "SA 360 BATTING GLOVES",
@@ -283,7 +286,8 @@
         "/img/sa-360-batting-gloves-mxhy6tpzpzg.webp",
         "/img/sa-360-batting-gloves-mxhy6vuq651.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/sa-360-batting-gloves-mn0x6.webp"
     },
     {
       "name": "SA 360 BATTING GLOVES",
@@ -314,7 +318,8 @@
         "/img/sa-360-batting-gloves-mxhy4f1nank.webp",
         "/img/sa-360-batting-gloves-mxhy4gskihy.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/sa-360-batting-gloves-mwri6.webp"
     },
     {
       "name": "SA TEST BATTING GLOVES",
@@ -345,7 +350,8 @@
         "/img/sa-test-batting-gloves-mxhy1guu1y6.webp",
         "/img/sa-test-batting-gloves-mxhy1iwlz2j.webp"
       ],
-      "old_price": 3500
+      "old_price": 3500,
+      "mobile_image": "/img/sa-test-batting-gloves-meg47.webp"
     },
     {
       "name": "SA T20 BATTING GLOVES",
