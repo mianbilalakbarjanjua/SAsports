@@ -15,11 +15,12 @@
         "Classic",
         "Colour",
         "Limited"
-      ]
+      ],
+      "hero": "img/whatsapp-image-2026-12-13-at-11-38-14-pm-mxm7u6quaw0.webp"
     },
     {
       "id": "gloves",
-      "name": "Gloves",
+      "name": "Batting Gloves",
       "subs": [
         "Wicketkeeping",
         "Batting"
@@ -49,7 +50,8 @@
         "Full Kits",
         "Accessories"
       ],
-      "tile": "img/whatsapp-image-2026-12-06-at-10-01-25-pm-mxm7bzu791r.webp"
+      "tile": "img/whatsapp-image-2026-12-06-at-10-01-25-pm-mxm7bzu791r.webp",
+      "hero": "img/whatsapp-image-2026-12-13-at-11-38-14-pm-1-mxm7vo6zjw6.webp"
     },
     {
       "name": "Thigh Pads",
@@ -60,13 +62,16 @@
     {
       "name": "Wicket Keeping Gloves",
       "id": "wicket-keeping-gloves",
-      "subs": []
+      "subs": [],
+      "tile": "img/8f95dc66-d908-4af0-a808-ca726cd09a9a-1-mxm7zg30t2u.webp",
+      "hero": "img/whatsapp-image-2026-12-14-at-12-07-50-am-mxm7zs138wf.webp"
     },
     {
       "name": "Wicket Keeping Pads",
       "id": "wicket-keeping-pads",
       "subs": [],
-      "tile": "img/whatsapp-image-2026-12-06-at-10-09-41-pm-1-mxm7l9oxsuj.webp"
+      "tile": "img/whatsapp-image-2026-12-06-at-10-09-41-pm-1-mxm7l9oxsuj.webp",
+      "hero": "img/whatsapp-image-2026-12-14-at-12-07-50-am-mxm80bnkxz7.webp"
     }
   ]
 }
