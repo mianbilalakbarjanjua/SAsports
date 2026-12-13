@@ -48,12 +48,14 @@
         "Kit Bags",
         "Full Kits",
         "Accessories"
-      ]
+      ],
+      "tile": "img/whatsapp-image-2026-12-06-at-10-01-25-pm-mxm7bzu791r.webp"
     },
     {
       "name": "Thigh Pads",
       "id": "thigh-pads",
-      "subs": []
+      "subs": [],
+      "tile": "img/whatsapp-image-2026-11-25-at-11-26-01-am-1-mxm7cwgfycu.webp"
     },
     {
       "name": "Wicket Keeping Gloves",
@@ -63,7 +65,8 @@
     {
       "name": "Wicket Keeping Pads",
       "id": "wicket-keeping-pads",
-      "subs": []
+      "subs": [],
+      "tile": "img/whatsapp-image-2026-12-06-at-10-09-41-pm-1-mxm7l9oxsuj.webp"
     }
   ]
 }
