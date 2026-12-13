@@ -36,7 +36,7 @@
     },
     {
       "id": "protect",
-      "name": "Helmets & Guards",
+      "name": "Helmets",
       "subs": [
         "Helmets",
         "Guards"
@@ -72,6 +72,12 @@
       "subs": [],
       "tile": "img/whatsapp-image-2026-12-06-at-10-09-41-pm-1-mxm7l9oxsuj.webp",
       "hero": "img/whatsapp-image-2026-12-14-at-12-07-50-am-mxm80bnkxz7.webp"
+    },
+    {
+      "name": "Protection",
+      "tile": "img/7be65f4f-48ca-4968-afe1-9ae9d2c173a4-mxm9ou72opg.webp",
+      "id": "protection",
+      "subs": []
     }
   ]
 }
