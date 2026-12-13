@@ -85,3 +85,26 @@ a.cpy{display:inline-block;text-decoration:none}
 .trust{list-style:none;padding:14px 0 0;margin:0;border-top:1px solid #e3e3e3;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:14px;color:#444}.trust li:before{content:"✓ ";color:#c9a227;font-weight:700}
 .rel{margin-top:60px}.rel h2{font-size:28px;margin-bottom:16px}
 @media(max-width:820px){.pdg{grid-template-columns:1fr;gap:20px}.pdi h1{font-size:26px}.trust{grid-template-columns:1fr}}
+
+/* ---- v5: images fully visible, no zoom, 2-tile mobile layout, category hero ---- */
+@media(hover:hover){.pc:hover .im img{transform:none}}
+.pc.tilt .im img{transform:none}
+.ct{background:#f3f3f1}.ct img{object-fit:contain}
+.car.big img{object-fit:contain;background:#f3f3f1}
+.car{scroll-snap-type:none}
+.chero{position:relative;overflow:hidden;background:#111;aspect-ratio:16/5}
+.chero img,.chero video{width:100%;height:100%;object-fit:cover}
+.chero .st{position:absolute;left:5vw;bottom:14%;color:#fff;font:400 clamp(26px,5vw,72px) Anton;text-transform:uppercase;max-width:80%;text-shadow:0 3px 20px #000a}
+@media(max-width:820px){
+.ann{height:30px;font-size:11px;gap:12px}.ann button{font-size:18px}
+.kh{padding:4px 3vw}.lgc img{height:38px}.kn{font-size:13px;gap:14px;padding:2px 0}.kr{gap:8px}.kr select{padding:4px;font-size:13px}
+.sec{padding:0 3vw}.sec h1,.sec h2{margin:22px 0 12px;padding:8px 0;font-size:clamp(22px,6.4vw,30px)}
+.cols{grid-template-columns:1fr 1fr;gap:10px}.ct{border-radius:10px}.ct span{left:8px;bottom:8px;padding:5px 11px;font-size:11px;max-width:calc(100% - 16px)}
+.grid{grid-template-columns:1fr 1fr;gap:10px}.pc{padding:4px 4px 10px}.pc h3{font-size:13px;margin:6px 4px 2px;line-height:1.25}.pr{margin:0 4px;font-size:13px}.bd{top:6px;right:6px;padding:3px 9px;font-size:11px}.qa{width:32px;height:32px;font-size:18px;right:6px;bottom:6px}
+.car{gap:10px}.car>*{flex:0 0 calc(50% - 5px)}.car.big>*{flex:0 0 calc(50% - 5px)}.car .ar,.cw .ar{display:none}
+.blk{padding:20px 0;margin-top:22px}.ab{margin-top:22px}.ab .in{padding:24px 3vw;gap:16px}.ab h2{font-size:clamp(28px,9vw,40px)}.ab p{font-size:15px}
+.vg{gap:8px}.kf{margin-top:28px;padding:22px 3vw 14px}.kf h4{font-size:20px}.kc{gap:14px;font-size:14px}.kc a{margin:4px 0}
+.cp{font-size:14px;margin-bottom:14px}.seo{margin:20px auto}.fq{padding:8px 0;font-size:14px}
+.chero{aspect-ratio:16/10}.chero .st{font-size:26px;bottom:12%}
+.pdi h1{font-size:22px}.pr.big{font-size:24px}.rel{margin-top:30px}.rel h2{font-size:22px}.est b{font-size:28px}
+}
