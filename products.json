@@ -597,7 +597,8 @@
         "/img/sa-pro-batting-pad-test-edition-mwwlnhtm7ik.webp",
         "/img/sa-pro-batting-pad-test-edition-mwwlnk02xwx.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/sa-pro-batting-pad-test-edition-mq01j.webp"
     },
     {
       "name": "MR 360 edition",
@@ -628,7 +629,8 @@
         "/img/mr-360-edition-mwwjuglqsrz.webp",
         "/img/mr-360-edition-mwwjuj79vl6.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/mr-360-edition-mqywb.webp"
     },
     {
       "name": "Pro 89 edition",
@@ -666,7 +668,8 @@
         "/img/pro-89-edition-mwwjrayplht.webp",
         "/img/pro-89-edition-mwwjrdbzl2c.webp"
       ],
-      "old_price": 7000
+      "old_price": 7000,
+      "mobile_image": "/img/pro-89-edition-mkeue.webp"
     },
     {
       "name": "Pro 89 edition",
@@ -704,7 +707,8 @@
         "/img/pro-89-edition-mwwjidayyvf.webp",
         "/img/pro-89-edition-mwwjif776lv.webp"
       ],
-      "old_price": 7000
+      "old_price": 7000,
+      "mobile_image": "/img/pro-89-edition-mvy48.webp"
     },
     {
       "category": "pads",
@@ -747,7 +751,8 @@
         "/img/sa-pro-colour-pads-black-mwwlh1c5fh3.webp",
         "/img/sa-pro-colour-pads-black-mwwlh35lb6m.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/sa-pro-colour-pads-black-myua1.webp"
     },
     {
       "category": "pads",
@@ -791,7 +796,8 @@
         "/img/sa-pro-colour-pads-royal-blue-mwwldjzxn2l.webp",
         "/img/sa-pro-colour-pads-royal-blue-mwwldllgyy4.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/sa-pro-colour-pads-royal-blue-mygdm.webp"
     },
     {
       "category": "pads",
