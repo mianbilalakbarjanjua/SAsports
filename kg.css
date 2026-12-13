@@ -75,7 +75,7 @@ a.cpy{display:inline-block;text-decoration:none}
 .bc{font-size:13px;color:#777;margin-bottom:18px}.bc a{color:#555}.bc span{color:#111}
 .pdg{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
 .gm{overflow:hidden;background:#fff;border:1px solid #e3e3e3;border-radius:12px;aspect-ratio:1/1;display:grid;place-items:center;cursor:zoom-in}
-.gm img{width:100%;height:100%;object-fit:contain;transition:transform .25s}.gm:hover img{transform:scale(1.8)}
+.gm img{width:100%;height:100%;object-fit:contain;transition:transform .25s}@media(hover:hover){.gm:hover img{transform:scale(1.8)}}
 .ths{display:flex;gap:10px;margin-top:12px;overflow-x:auto}.ths button{flex:0 0 76px;height:76px;border:2px solid #ddd;border-radius:8px;background:#fff;padding:2px;cursor:pointer}.ths button.on{border-color:#c9a227}.ths img{width:100%;height:100%;object-fit:contain}
 .pdi h1{font-size:34px;margin:0 0 8px;line-height:1.15}.pdi h3{margin:18px 0 6px}
 .tag{display:inline-block;font-size:12px;padding:3px 10px;border:1px solid #ccc;border-radius:20px;margin-right:6px}.tag.g{background:#c9a227;border-color:#c9a227;color:#000}
@@ -115,4 +115,16 @@ a.cpy{display:inline-block;text-decoration:none}
 .tabs{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;margin:0 0 12px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{padding:5px 13px;font-size:13px;margin:0;flex:0 0 auto}
 .sec h1{font-size:clamp(20px,6vw,26px)}.seo{padding:0 3vw;font-size:14px}.seo h2{font-size:20px}
 .wa{padding:8px 14px;font-size:13px;right:10px;bottom:10px}
+}
+
+/* ---- v7: custom bat builder + product page tuned for phones ---- */
+@media(max-width:820px){
+.gm{cursor:default}.ths button{flex:0 0 56px;height:56px}.ths{gap:8px;margin-top:8px}
+.pdg{gap:12px}.pdi h1{font-size:20px;margin:0 0 6px;padding:0;border:0}.pdd{font-size:14px;line-height:1.55}.pf{font-size:13px;line-height:1.5}.pdi h3{font-size:15px;margin:10px 0 4px}
+.pdb{gap:8px;margin:12px 0}.pdb .add,.pdb .btn{padding:11px 16px;font-size:14px;flex:1;text-align:center}.trust{font-size:12px;gap:4px 10px;grid-template-columns:1fr 1fr}.avl{font-size:13px}.po{font-size:11px}.po select{padding:8px;font-size:14px}
+.cz{gap:10px}.czi{position:static;display:flex;gap:10px;align-items:center;text-align:left}.czi .est{flex:1;margin:0;padding:8px 12px;border-radius:10px}.est span{font-size:12px}.est b{font-size:22px}.est small{font-size:11px}
+.sw{width:64px;flex:0 0 64px}.sw svg{max-height:96px!important}.sw p{display:none}
+.czf>label{font-size:13px;margin:12px 0 4px}.czf input:not([type=radio]):not([type=checkbox]),.czf select,.czf textarea{padding:8px 10px;font-size:14px;margin-bottom:6px}
+.op{gap:6px}.op label span{padding:6px 11px;font-size:13px;border-radius:7px}.dot span{width:28px!important;height:28px!important}
+.czf .btn{width:100%;padding:12px;font-size:15px}.czf .note{font-size:12px}
 }
