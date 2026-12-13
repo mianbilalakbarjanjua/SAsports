@@ -1,6 +1,33 @@
 {
   "products": [
     {
+      "name": "MoonWalker Wicketkeeping Pads",
+      "category": "wicket-keeping-pads",
+      "sub": "General",
+      "price": 3500,
+      "image": "/img/moonwalker-wicketkeeping-pads-mxmapf4hq9f.webp",
+      "description": "Special Meterial",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Full Protection",
+        "International Design"
+      ],
+      "options": [],
+      "bestseller": false,
+      "new_launch": true,
+      "hidden": false,
+      "gallery": [
+        "/img/moonwalker-wicketkeeping-pads-mxmapj49egl.webp",
+        "/img/moonwalker-wicketkeeping-pads-mxmapm1w8i5.webp",
+        "/img/moonwalker-wicketkeeping-pads-mxmapqdglao.webp",
+        "/img/moonwalker-wicketkeeping-pads-mxmapsyr470.webp",
+        "/img/moonwalker-wicketkeeping-pads-mxmapw4jfja.webp",
+        "/img/moonwalker-wicketkeeping-pads-mxmapyxi3z1.webp"
+      ],
+      "mobile_image": "/img/moonwalker-wicketkeeping-pads-mxmapf4hq9f-m.webp",
+      "old_price": 5000
+    },
+    {
       "name": "SA PLAYER EDITION WICKET KEEPING GLOVES",
       "category": "wicket-keeping-gloves",
       "sub": "General",
