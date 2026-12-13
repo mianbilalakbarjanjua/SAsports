@@ -108,3 +108,11 @@ a.cpy{display:inline-block;text-decoration:none}
 .chero{aspect-ratio:16/10}.chero .st{font-size:26px;bottom:12%}
 .pdi h1{font-size:22px}.pr.big{font-size:24px}.rel{margin-top:30px}.rel h2{font-size:22px}.est b{font-size:28px}
 }
+
+/* ---- v6: category pages as compact as home on phones ---- */
+@media(max-width:820px){
+.im{aspect-ratio:1/1}.im img{padding:2px}
+.tabs{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;margin:0 0 12px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{padding:5px 13px;font-size:13px;margin:0;flex:0 0 auto}
+.sec h1{font-size:clamp(20px,6vw,26px)}.seo{padding:0 3vw;font-size:14px}.seo h2{font-size:20px}
+.wa{padding:8px 14px;font-size:13px;right:10px;bottom:10px}
+}
