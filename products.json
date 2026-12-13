@@ -840,7 +840,8 @@
         "/img/sa-pro-colour-pads-red-mwwl4qa309w.webp",
         "/img/sa-pro-colour-pads-red-mwwl4s7pucm.webp"
       ],
-      "old_price": 8000
+      "old_price": 8000,
+      "mobile_image": "/img/sa-pro-colour-pads-red-mgw4b.webp"
     },
     {
       "category": "pads",
@@ -881,7 +882,8 @@
         "/img/sa-limited-edition-pads-black-mwwl0i9wn85.webp",
         "/img/sa-limited-edition-pads-black-mwwl0kl7n5k.webp"
       ],
-      "old_price": 9000
+      "old_price": 9000,
+      "mobile_image": "/img/sa-limited-edition-pads-black-m2bti.webp"
     },
     {
       "category": "pads",
@@ -918,7 +920,8 @@
         "/img/sa-limited-edition-pads-white-mwwkwxn52f3.webp",
         "/img/sa-limited-edition-pads-white-mwwkwzmf15x.webp"
       ],
-      "old_price": 9000
+      "old_price": 9000,
+      "mobile_image": "/img/sa-limited-edition-pads-white-mdcf5.webp"
     },
     {
       "category": "pads",
@@ -955,7 +958,8 @@
       "gallery": [
         "/img/sa-thigh-guard-white-mwwlx279cio.webp"
       ],
-      "old_price": 6487
+      "old_price": 6487,
+      "mobile_image": "/img/sa-pro-grade-leather-thai-pad-m1d2i.webp"
     },
     {
       "category": "pads",
@@ -992,7 +996,8 @@
       "gallery": [
         "/img/sa-pro-thigh-guard-mwwlxrnixxs.webp"
       ],
-      "old_price": 6500
+      "old_price": 6500,
+      "mobile_image": "/img/sa-pro-grade-leather-thai-pad-mb4c2.webp"
     }
   ]
 }
