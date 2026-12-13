@@ -1,0 +1,54 @@
+{
+  "categories": [
+    {
+      "id": "bats",
+      "name": "Bats",
+      "subs": [
+        "Premium",
+        "Classic"
+      ]
+    },
+    {
+      "id": "pads",
+      "name": "Pads",
+      "subs": [
+        "Classic",
+        "Colour",
+        "Limited"
+      ]
+    },
+    {
+      "id": "gloves",
+      "name": "Gloves",
+      "subs": [
+        "Wicketkeeping",
+        "Batting"
+      ]
+    },
+    {
+      "id": "balls",
+      "name": "Balls",
+      "subs": [
+        "Match",
+        "Practice"
+      ]
+    },
+    {
+      "id": "protect",
+      "name": "Helmets & Guards",
+      "subs": [
+        "Helmets",
+        "Guards"
+      ]
+    },
+    {
+      "id": "kits",
+      "name": "Kit Bags",
+      "subs": [
+        "Kit Bags",
+        "Full Kits",
+        "Accessories"
+      ]
+    }
+  ]
+}
