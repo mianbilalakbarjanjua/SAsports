@@ -52,7 +52,7 @@ function edit(i){cur=i;file=null;const p=i<0?{category:'bats',sub:'Premium',opti
 $('#dlg').innerHTML=`<div class="in"><h2 style="margin:0">${i<0?'نیا پروڈکٹ':'پروڈکٹ میں تبدیلی'}</h2>
 <div class="pic" onclick="$('#e_file').click()"><img id="e_img" src="${esc(img(p.image))}" ${p.image?'':'hidden'}><b>📷 تصویر چنیں یا بدلیں</b><br><small>تصویر خود بخود صاف (HD) اور ہلکی ہو جائے گی</small></div><input id="e_file" type="file" accept="image/*" hidden onchange="pick(this.files[0])">
 ${F('پروڈکٹ کا نام','<input id="e_name" value="'+esc(p.name||'')+'" placeholder="SA PRO Batting Pad">')}
-<div class="two">${F('کیٹیگری','<select id="e_cat" onchange="subs()">'+Object.entries(CATS).map(([k,v])=>`<option value="${k}" ${!p.new_category&&p.category===k?'selected':''}>${v[0]}</option>`).join('')+customCats().map(n=>`<option value="c:${esc(n)}" ${p.new_category===n?'selected':''}>${esc(n)}</option>`).join('')+'<option value="__new">➕ نئی کیٹیگری</option></select><input id="e_newcat" dir="ltr" placeholder="Thigh Pads" style="margin-top:8px" hidden>','(نئی کیٹیگری کے لیے آخری آپشن چنیں)')}<div id="e_subw">${F('ذیلی کیٹیگری','<select id="e_sub"></select>')}</div></div>
+<div class="two">${F('کیٹیگری','<select id="e_cat" onchange="subs()">'+Object.entries(CATS).map(([k,v])=>`<option value="${k}" ${p.category===k?'selected':''}>${v[0]}</option>`).join('')+'</select>')}${F('ذیلی کیٹیگری','<select id="e_sub"></select>')}</div>
 <div class="two">${F('قیمت (روپے)','<input id="e_price" type="number" inputmode="numeric" value="'+(p.price||'')+'">')}${F('پرانی قیمت','<input id="e_old" type="number" inputmode="numeric" value="'+(p.old_price||'')+'">','(اختیاری، سیل کا نشان آئے گا)')}</div>
 <div class="two">${F('سائز','<input id="e_size" value="'+esc(p.size||'')+'" placeholder="Full Size / 26 inch">')}${F('سٹاک','<input id="e_stock" type="number" inputmode="numeric" value="'+(p.stock==null?'':p.stock)+'">','(خالی = نہ دکھائیں، 0 = ختم)')}</div>
 ${F('خاص باتیں','<textarea id="e_feat" rows="4" placeholder="Sheep leather&#10;Full protection&#10;International standards">'+esc((p.features||[]).join('\n'))+'</textarea>','(ہر بات نئی لائن میں)')}
@@ -61,8 +61,7 @@ ${F('تفصیل','<textarea id="e_desc" rows="2">'+esc(p.description||'')+'</tex
 <div class="chk"><label><input type="checkbox" id="e_best" ${p.bestseller?'checked':''}>بیسٹ سیلر</label><label><input type="checkbox" id="e_new" ${p.new_launch?'checked':''}>نئی لانچ</label><label><input type="checkbox" id="e_hid" ${p.hidden?'checked':''}>سائٹ سے چھپائیں</label></div></div>
 <div class="foot"><button class="pri big" onclick="save()">💾 محفوظ کریں</button><button onclick="$('#dlg').close()">بند</button>${i>=0?'<button class="dan" onclick="del()">🗑 مٹائیں</button>':''}</div>`;
 subs(p.sub);drawOpts();$('#dlg').showModal()}
-const customCats=()=>[...new Set(prods.map(x=>x.new_category&&String(x.new_category).trim()).filter(Boolean))];
-function subs(v){const c=$('#e_cat').value,own=!CATS[c];$('#e_subw').hidden=own;$('#e_newcat').hidden=c!=='__new';$('#e_sub').innerHTML=own?'':CATS[c][1].map(s=>`<option ${s===v?'selected':''}>${s}</option>`).join('')}
+function subs(v){const c=$('#e_cat').value;$('#e_sub').innerHTML=CATS[c][1].map(s=>`<option ${s===v?'selected':''}>${s}</option>`).join('')}
 function drawOpts(){$('#opts').innerHTML=OP.map((x,k)=>`<div class="orow"><input dir="ltr" placeholder="Hand" value="${esc(x.n)}" oninput="OP[${k}].n=this.value"><input dir="ltr" placeholder="Left, Right" value="${esc(x.v)}" oninput="OP[${k}].v=this.value"><button type="button" class="dan" onclick="OP.splice(${k},1);drawOpts()">✕</button></div>`).join('')}
 function addOpt(k){OP.push(k<0?{n:'',v:''}:{n:PRESETS[k][1],v:PRESETS[k][2]});drawOpts()}
 async function pick(f){if(!f)return;toast('تصویر تیار ہو رہی ہے…',0);try{const b=await createImageBitmap(f),s=Math.min(1,1800/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);c.getContext('2d').drawImage(b,0,0,c.width,c.height);
@@ -73,15 +72,11 @@ async function push(msg){const o=Object.assign({},data,{products:prods});sha=awa
 async function save(){const n=$('#e_name').value.trim(),pr=+$('#e_price').value;if(!n)return toast('پروڈکٹ کا نام لکھیں');if(!(pr>0))return toast('قیمت لکھیں');
 const old=cur<0?{}:prods[cur];if(!file&&!old.image)return toast('تصویر چنیں');toast('محفوظ ہو رہا ہے…',0);
 try{let im=old.image;if(file){im='/img/'+slug(n)+'-'+Date.now().toString(36)+'.webp';await put(im.slice(1),await b64(file),'Add photo '+n)}
-const cv=$('#e_cat').value;let nc='';if(cv==='__new'){nc=$('#e_newcat').value.trim();if(!nc){toast('نئی کیٹیگری کا نام لکھیں');return}}else if(cv.indexOf('c:')===0)nc=cv.slice(2);
-const p=Object.assign({},old,{name:n,category:nc?'':cv,sub:nc?'':$('#e_sub').value,price:pr,image:im,description:$('#e_desc').value.trim(),size:$('#e_size').value.trim(),
+const p=Object.assign({},old,{name:n,category:$('#e_cat').value,sub:$('#e_sub').value,price:pr,image:im,description:$('#e_desc').value.trim(),size:$('#e_size').value.trim(),
 features:$('#e_feat').value.split('\n').map(x=>x.trim()).filter(Boolean),options:OP.filter(x=>x.n.trim()&&x.v.trim()).map(x=>({name:x.n.trim(),values:x.v.split(/[,،]/).map(z=>z.trim()).filter(Boolean)})),
 bestseller:$('#e_best').checked,new_launch:$('#e_new').checked,hidden:$('#e_hid').checked});
-if(nc){p.new_category=nc;delete p.category;delete p.sub}else delete p.new_category;
 const od=+$('#e_old').value,st=$('#e_stock').value;if(od>0)p.old_price=od;else delete p.old_price;if(st!=='')p.stock=Math.max(0,+st);else delete p.stock;
-if(cur<0)prods.unshift(p);else prods[cur]=p;await push((cur<0?'Add ':'Update ')+n);if(nc)await addTile(nc,im);$('#dlg').close();main();toast('✔ محفوظ ہو گیا۔ سائٹ پر ایک دو منٹ میں نظر آئے گا۔',5000)}catch(e){toast(e.message||'مسئلہ آیا، دوبارہ کوشش کریں۔',6000)}}
-const slg=x=>String(x).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-async function addTile(nc,im){try{const r=await gh('home.json');if(!r.ok)return;const j=await r.json(),h=JSON.parse(dec(j.content));h.collections=h.collections||[];if(h.collections.some(c=>c&&slg(c.title)===slg(nc)))return;h.collections.push({title:nc,image:im,link:''});await put('home.json',enc(JSON.stringify(h,null,1)),'Add collection tile '+nc,j.sha)}catch(e){}}
+if(cur<0)prods.unshift(p);else prods[cur]=p;await push((cur<0?'Add ':'Update ')+n);$('#dlg').close();main();toast('✔ محفوظ ہو گیا۔ سائٹ پر ایک دو منٹ میں نظر آئے گا۔',5000)}catch(e){toast(e.message||'مسئلہ آیا، دوبارہ کوشش کریں۔',6000)}}
 async function del(){if(!confirm('کیا واقعی یہ پروڈکٹ مٹانا ہے؟'))return;const keep=prods[cur];prods.splice(cur,1);toast('مٹایا جا رہا ہے…',0);try{await push('Delete '+(keep.name||''));$('#dlg').close();main();toast('پروڈکٹ مٹا دیا گیا۔')}catch(e){prods.splice(cur,0,keep);toast(e.message,6000)}}
 C.tok?load():login();
 </script></body></html>
