@@ -49,6 +49,21 @@
         "Full Kits",
         "Accessories"
       ]
+    },
+    {
+      "name": "Thigh Pads",
+      "id": "thigh-pads",
+      "subs": []
+    },
+    {
+      "name": "Wicket Keeping Gloves",
+      "id": "wicket-keeping-gloves",
+      "subs": []
+    },
+    {
+      "name": "Wicket Keeping Pads",
+      "id": "wicket-keeping-pads",
+      "subs": []
     }
   ]
 }
