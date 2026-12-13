@@ -382,7 +382,8 @@
         "/img/sa-t20-batting-gloves-mxhxwwxmws8.webp",
         "/img/sa-t20-batting-gloves-mxhxwz44vzy.webp"
       ],
-      "old_price": 3000
+      "old_price": 3000,
+      "mobile_image": "/img/sa-t20-batting-gloves-mwosm.webp"
     },
     {
       "name": "SA PLAYER DUFFEL KIT BAG",
@@ -402,7 +403,8 @@
         "/img/sa-plauer-duffel-kit-bag-mxhxsjtshcl.webp",
         "/img/sa-plauer-duffel-kit-bag-mxhxsm21fwf.webp"
       ],
-      "old_price": 6500
+      "old_price": 6500,
+      "mobile_image": "/img/sa-player-duffel-kit-bag-mjt4o.webp"
     },
     {
       "name": "SA G1 THAI PADS",
@@ -434,7 +436,8 @@
         "/img/sa-g1-thai-padas-mwwmjt8pce3.webp",
         "/img/sa-g1-thai-padas-mwwmjutm66e.webp"
       ],
-      "old_price": 5495
+      "old_price": 5495,
+      "mobile_image": "/img/sa-g1-thai-pads-mp74l.webp"
     },
     {
       "name": "SA PLAYER EDITION LEG THAI PAD",
@@ -481,7 +484,8 @@
         "/img/sa-player-edition-leg-thai-pad-mwwmda83sng.webp",
         "/img/sa-player-edition-leg-thai-pad-mwwmdbz5y3e.webp"
       ],
-      "old_price": 4500
+      "old_price": 4500,
+      "mobile_image": "/img/sa-player-edition-leg-thai-pad-mh327.webp"
     },
     {
       "name": "SA PRO BATTING PAD",
@@ -519,7 +523,8 @@
       "gallery": [
         "/img/sa-pro-batting-pad-mwwlu4enek1.webp"
       ],
-      "old_price": 5000
+      "old_price": 5000,
+      "mobile_image": "/img/sa-pro-batting-pad-mxi4w.webp"
     },
     {
       "name": "SA Pro Batting Pad",
@@ -557,7 +562,8 @@
       "gallery": [
         "/img/sa-pro-batting-pad-mwwlr4jz03i.webp"
       ],
-      "old_price": 4990
+      "old_price": 4990,
+      "mobile_image": "/img/sa-pro-batting-pad-mgp4q.webp"
     },
     {
       "name": "SA Pro Batting Pad Test Edition",
