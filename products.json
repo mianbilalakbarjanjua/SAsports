@@ -4,6 +4,32 @@
       "name": "SA PLAYER EDITION WICKET KEEPING GLOVES",
       "category": "wicket-keeping-gloves",
       "sub": "General",
+      "price": 5000,
+      "image": "/img/sa-player-edition-wicket-keeping-gloves-mxm8arofbat.webp",
+      "description": "HIGH QUALITY METERIAL",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "FULL PROTECTION"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            "Black",
+            "White"
+          ]
+        }
+      ],
+      "bestseller": false,
+      "new_launch": true,
+      "hidden": false,
+      "mobile_image": "/img/sa-player-edition-wicket-keeping-gloves-mxm8arofbat-m.webp",
+      "old_price": 6500
+    },
+    {
+      "name": "SA PLAYER EDITION WICKET KEEPING GLOVES",
+      "category": "wicket-keeping-gloves",
+      "sub": "General",
       "price": 4000,
       "image": "/img/sa-player-edition-wicket-keeping-gloves-mxm88gkegbo.webp",
       "description": "HIGH QUALITY METERIAL",
