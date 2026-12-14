@@ -8,12 +8,29 @@
     {
       "image": "img/whatsapp-image-2026-12-13-at-11-38-14-pm-1-mxm8cbb69tc.webp",
       "mobile_image": "img/whatsapp-image-2026-12-13-at-11-38-14-pm-mxm8cwt559m.webp"
+    },
+    {
+      "title": "FULLY HANDCRAFTED ENGLISH WILLOW BATS",
+      "link": "bats/",
+      "video": "img/e82a92caae55ca93ecb1ceb1d2b35689-mxnig2im405.mp4"
+    },
+    {
+      "image": "img/787179654-913161478073331-2604735066920277332-n-mxnihyttkis.webp",
+      "mobile_image": "img/787179654-913161478073331-2604735066920277332-n-mxnii9xj7nc.webp"
+    },
+    {
+      "mobile_image": "img/912148478-17917146276507776-8741395068018698954-n-mxniiu2nazl.webp",
+      "image": "img/912148478-17917146276507776-8741395068018698954-n-mxniiydn6bp.webp"
+    },
+    {
+      "image": "img/952326726-17919975237507776-5448144240878804812-n-mxnijc0jk3c.webp",
+      "mobile_image": "img/952326726-17919975237507776-5448144240878804812-n-mxnijph9bty.webp"
     }
   ],
   "collections": [
     {
       "title": "Cricket Bats",
-      "image": "img/bat-apex.webp",
+      "image": "img/861885570-17913009162507776-6198214229320980140-n-mxnikaok4po.webp",
       "link": "bats/"
     },
     {
@@ -63,7 +80,14 @@
     }
   ],
   "trusted_title": "Trusted by Players",
-  "trusted": [],
+  "trusted": [
+    {
+      "image": "img/749076842-17898493911507776-7834864078676518581-n-mxnilit10y7.webp"
+    },
+    {
+      "image": "img/751219757-17898493923507776-1313183395220286503-n-mxnilrsmx0p.webp"
+    }
+  ],
   "about_title": "Ignite your game",
   "about_text": "SA Sports is a Sialkot manufacturer of premium cricket bats and a complete cricket gear dealer. Custom bats are made to the weight, pick-up and profile you play with, delivered worldwide.",
   "about_image": "img/h-stad.webp",
