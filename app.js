@@ -3,6 +3,8 @@
 const off=()=>{if(cur){cur.style.transform='';cur.classList.remove('tilt');cur=null}};
 document.addEventListener('pointermove',e=>{if(e.pointerType&&e.pointerType!=='mouse')return;const c=e.target.closest&&e.target.closest('.pc');if(cur&&cur!==c)off();if(!c)return;cur=c;c.classList.add('tilt');const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+(x*18).toFixed(2)+'deg) rotateX('+(-y*18).toFixed(2)+'deg) scale(1.06)'});
 document.addEventListener('mouseleave',off);window.addEventListener('blur',off)}catch(e){}})();
+/* same rules injected here too, so an old cached stylesheet can never crop pictures */
+try{const st=document.createElement('style');st.textContent='.gm img,.im img,.pc img,.ths img,.it img,.pv img{object-fit:contain!important;transform:none!important}.gm{cursor:default!important}.gm,.im{position:relative}.gm img,.im img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;transform:none!important}';document.head.appendChild(st)}catch(e){}
 let WA='923434762195';const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let CUR='PKR';try{CUR=localStorage.getItem('sa_cur')||'PKR'}catch(e){}
 let RATES={USD:0.0036,GBP:0.0027,EUR:0.0031};const SYM={USD:'$',GBP:'£',EUR:'€'};

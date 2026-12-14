@@ -128,3 +128,10 @@ a.cpy{display:inline-block;text-decoration:none}
 .op{gap:6px}.op label span{padding:6px 11px;font-size:13px;border-radius:7px}.dot span{width:28px!important;height:28px!important}
 .czf .btn{width:100%;padding:12px;font-size:15px}.czf .note{font-size:12px}
 }
+
+/* ---- v8: product pictures are ALWAYS shown whole, never zoomed or cropped (finger, mouse or touch) ---- */
+.gm img,.im img,.pc img,.ths img,.it img,.pv img{object-fit:contain!important;transform:none!important}
+.gm{cursor:default!important}
+
+/* the real cause of cropped pictures: the image was taller than its box and the box hid the rest */
+.gm,.im{position:relative}.gm img,.im img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;transform:none!important}
