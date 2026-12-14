@@ -469,7 +469,7 @@
       "category": "kits",
       "sub": "Kit Bags",
       "price": 5000,
-      "image": "/img/sa-plauer-duffel-kit-bag-mxhxser5uug.webp",
+      "image": "/img/sa-plauer-duffel-kit-bag-mxhxshveq5v.webp",
       "description": "Space dubble kit\nShoes separate pocket\nBat pocket seprate",
       "size": "Full Size/Adult Size",
       "features": [],
@@ -478,12 +478,11 @@
       "new_launch": true,
       "hidden": false,
       "gallery": [
-        "/img/sa-plauer-duffel-kit-bag-mxhxshveq5v.webp",
+        "/img/sa-plauer-duffel-kit-bag-mxhxser5uug.webp",
         "/img/sa-plauer-duffel-kit-bag-mxhxsjtshcl.webp",
         "/img/sa-plauer-duffel-kit-bag-mxhxsm21fwf.webp"
       ],
-      "old_price": 6500,
-      "mobile_image": "/img/sa-player-duffel-kit-bag-mjt4o.webp"
+      "old_price": 6500
     },
     {
       "name": "SA G1 THAI PADS",
