@@ -1,6 +1,32 @@
 {
   "products": [
     {
+      "name": "SA PRO LEVEL ABDOMINAL GUARD",
+      "category": "protection",
+      "sub": "General",
+      "price": 700,
+      "image": "/img/sa-pro-level-abdominal-guard-mxnhie8tip4.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "* High-quality protective construction",
+        "* Lightweight and comfortable design",
+        "* Strong impact resistance",
+        "* Ergonomic fit for better movement",
+        "* Soft inner padding for added comfort",
+        "* Ideal for professional and club-level cricketers"
+      ],
+      "options": [],
+      "bestseller": false,
+      "new_launch": true,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-pro-level-abdominal-guard-mxnhiitcmsy.webp"
+      ],
+      "mobile_image": "/img/sa-pro-level-abdominal-guard-mxnhie8tip4-m.webp",
+      "old_price": 1000
+    },
+    {
       "name": "MoonWalker Wicketkeeping Pads",
       "category": "wicket-keeping-pads",
       "sub": "General",
