@@ -193,7 +193,7 @@
       "category": "kits",
       "sub": "Kit Bags",
       "price": 15000,
-      "image": "/img/sa-champions-x-team-bag-mxhyn5k4cit.webp",
+      "image": "/img/sa-champions-x-team-bag-mxhynew1uu6.webp",
       "description": "",
       "size": "Full Size/Adult Size",
       "features": [
@@ -206,11 +206,10 @@
       "new_launch": false,
       "hidden": false,
       "gallery": [
-        "/img/sa-champions-x-team-bag-mxhynadux0m.webp",
-        "/img/sa-champions-x-team-bag-mxhynew1uu6.webp"
+        "/img/sa-champions-x-team-bag-mxhyn5k4cit.webp",
+        "/img/sa-champions-x-team-bag-mxhynadux0m.webp"
       ],
-      "old_price": 18000,
-      "mobile_image": "/img/sa-champions-x-team-bag-mprgu.webp"
+      "old_price": 18000
     },
     {
       "name": "SA PRO EDITION  SHOULDER BAG",
