@@ -93,8 +93,37 @@
   ],
   "about_title": "Ignite your game",
   "about_text": "SA Sports is a Sialkot manufacturer of premium cricket bats and a complete cricket gear dealer. Custom bats are made to the weight, pick-up and profile you play with, delivered worldwide.",
-  "about_image": "img/h-stad.webp",
+  "about_image": "img/712289450-980893288058449-4252358590703735825-n-mxnjfjae3vt.webp",
   "videos_title": "Quality you can count on",
-  "videos": [],
-  "gallery": []
+  "videos": [
+    {
+      "file": "img/e82a92caae55ca93ecb1ceb1d2b35689-mxnjfwg4fto.mp4"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-15-26-pm-mxnjgdhlu8u.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-15-27-pm-mxnji3q78h2.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-15-29-pm-mxnji9q90u4.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-15-29-pm-1-mxnjij0dmbc.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-20-51-pm-mxnjj4zucpz.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-20-52-pm-mxnjjbxn7kx.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-20-52-pm-1-mxnjjouhvgj.webp"
+    },
+    {
+      "image": "img/whatsapp-image-2026-12-14-at-10-20-52-pm-2-mxnjjxdyfdr.webp"
+    }
+  ]
 }
