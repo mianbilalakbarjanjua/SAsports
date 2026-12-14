@@ -1,6 +1,40 @@
 {
   "products": [
     {
+      "name": "SA PRO BATTING PAD",
+      "category": "pads",
+      "sub": "Classic",
+      "price": 5000,
+      "image": "/img/sa-pro-batting-pad-mxnhnho5u28.webp",
+      "description": "",
+      "size": "Full Size/Adult Size",
+      "features": [
+        "Player edition edition",
+        "International standards",
+        "SIZE : Standard ( 26 inch )",
+        "Right hand & left hand",
+        "Full protection"
+      ],
+      "options": [
+        {
+          "name": "Hand",
+          "values": [
+            "Right Hand",
+            "Left Hand"
+          ]
+        }
+      ],
+      "bestseller": true,
+      "new_launch": true,
+      "hidden": false,
+      "gallery": [
+        "/img/sa-pro-batting-pad-mxnhnn8e0c8.webp",
+        "/img/sa-pro-batting-pad-mxnhnsll9xm.webp"
+      ],
+      "mobile_image": "/img/sa-pro-batting-pad-mxnhnho5u28-m.webp",
+      "old_price": 6500
+    },
+    {
       "name": "SA PRO LEVEL ABDOMINAL GUARD",
       "category": "protection",
       "sub": "General",
