@@ -300,8 +300,8 @@
     },
     {
       "name": "SA T20 THAI PAD",
-      "category": "pads",
-      "sub": "Classic",
+      "category": "thigh-pads",
+      "sub": "General",
       "price": 1500,
       "image": "/img/sa-t20-thai-pad-mxhy9n70cbu.webp",
       "description": "",
@@ -320,7 +320,7 @@
           ]
         }
       ],
-      "bestseller": false,
+      "bestseller": true,
       "new_launch": true,
       "hidden": false,
       "gallery": [
